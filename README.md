@@ -2,7 +2,7 @@
 
 **Cofounder & Executive Vice President · Shenzhen**
 
-I run POS terminal products and global sales. Nights, I contribute to open source, with focused fixes for messaging, scheduled jobs, sign-in, and platform compatibility. My contributions include [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenClaw Weixin](https://github.com/NewFuture/openclaw-weixin), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), and [GNU Gnulib](https://github.com/coreutils/gnulib).
+I run POS terminal products and global sales. Nights, I contribute to open source, with focused fixes for messaging, scheduled jobs, sign-in, and platform compatibility. My contributions include [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), and [GNU Gnulib](https://github.com/coreutils/gnulib).
 
 <table>
   <tr>
@@ -24,11 +24,6 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
     <td align="center"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
     <td><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="170" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/DeepSeek%20Harness-555555" /></a></td>
     <td align="right"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="107" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a></td>
-    <td><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="232" height="30" alt="OpenClaw Weixin merged" src="https://img.shields.io/badge/OpenClaw%20Weixin%20merged-555555" /></a></td>
-    <td align="right"><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="26" height="30" alt="OpenClaw Weixin merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3ANewFuture%2Fopenclaw-weixin%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
@@ -71,13 +66,6 @@ Landed a Win32 directory-picker fix: native UTF-16 path reads were truncating at
 
 - [Commits](https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star)
 - [The path fix](https://github.com/deepseek-ai/deepseek-harness/commit/51c242749a606c6f001d0eb3894cbc26496e01e5)
-
-## OpenClaw Weixin
-
-Fixed replay handling for incoming WeChat messages and made QR login preserve the account alias passed on the command line.
-
-- [Message replay fix](https://github.com/NewFuture/openclaw-weixin/pull/41)
-- [QR login account alias fix](https://github.com/NewFuture/openclaw-weixin/pull/53)
 
 ## OpenMausBot
 
