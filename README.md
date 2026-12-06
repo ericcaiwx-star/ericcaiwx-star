@@ -2,7 +2,7 @@
 
 **Cofounder & Executive Vice President · Shenzhen**
 
-I run POS terminal products and global sales. Nights, I contribute to [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), and [GNU Gnulib](https://github.com/coreutils/gnulib) — small, evidenced fixes on the surfaces operators actually hit: channels, first-run, and macOS, Windows, and Linux edges.
+I run POS terminal products and global sales. Nights, I contribute to open source, with focused fixes for messaging, scheduled jobs, sign-in, and platform compatibility. My contributions include [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenClaw Weixin](https://github.com/NewFuture/openclaw-weixin), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), and [GNU Gnulib](https://github.com/coreutils/gnulib).
 
 <table>
   <tr>
@@ -16,9 +16,24 @@ I run POS terminal products and global sales. Nights, I contribute to [OpenClaw 
     <td align="right"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="35" height="30" alt="OpenClaw merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Aopenclaw%2Fopenclaw%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a></td>
+    <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="132" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
+    <td align="right"><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="107" height="30" alt="Hermes Agent contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
     <td><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="170" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/DeepSeek%20Harness-555555" /></a></td>
     <td align="right"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="107" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a></td>
+    <td><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="232" height="30" alt="OpenClaw Weixin merged" src="https://img.shields.io/badge/OpenClaw%20Weixin%20merged-555555" /></a></td>
+    <td align="right"><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="26" height="30" alt="OpenClaw Weixin merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3ANewFuture%2Fopenclaw-weixin%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
+    <td><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="198" height="30" alt="OpenMausBot merged" src="https://img.shields.io/badge/OpenMausBot%20merged-555555" /></a></td>
+    <td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="26" height="30" alt="OpenMausBot merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Amilind-soni%2FOpenMausBot%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a></td>
@@ -41,6 +56,13 @@ I run POS terminal products and global sales. Nights, I contribute to [OpenClaw 
 
 - [Merged pull requests](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
 
+## Hermes Agent
+
+Co-authored a fix that lets scheduled jobs use loopback aliases such as `localhost` with a configured local model endpoint.
+
+- [Merged fix and contributor credit](https://github.com/NousResearch/hermes-agent/pull/162274)
+- [Co-authored commit on main](https://github.com/NousResearch/hermes-agent/commit/b73180a06d1b1a6b3797a7d44c68229bbd479b6a)
+
 ## DeepSeek Harness
 
 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — Everything is a Plugin.
@@ -49,6 +71,19 @@ Landed a Win32 directory-picker fix: native UTF-16 path reads were truncating at
 
 - [Commits](https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star)
 - [The path fix](https://github.com/deepseek-ai/deepseek-harness/commit/51c242749a606c6f001d0eb3894cbc26496e01e5)
+
+## OpenClaw Weixin
+
+Fixed replay handling for incoming WeChat messages and made QR login preserve the account alias passed on the command line.
+
+- [Message replay fix](https://github.com/NewFuture/openclaw-weixin/pull/41)
+- [QR login account alias fix](https://github.com/NewFuture/openclaw-weixin/pull/53)
+
+## OpenMausBot
+
+Fixed a sign-in race so an earlier email delivery failure no longer invalidates a newer sign-in code.
+
+- [Merged sign-in fix](https://github.com/milind-soni/OpenMausBot/pull/5448)
 
 ## Gnulib
 
