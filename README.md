@@ -2,7 +2,7 @@
 
 **Cofounder & Executive Vice President · Shenzhen**
 
-I run POS terminal products and global sales. Nights, I contribute to open source, with focused fixes for messaging, scheduled jobs, sign-in, and platform compatibility. My contributions include [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), and [GNU Gnulib](https://github.com/coreutils/gnulib).
+I run POS terminal products and global sales. Nights, I contribute to open source, with focused fixes for messaging, scheduled jobs, sign-in, and platform compatibility. My contributions include [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [OpenClaw QQBot](https://github.com/tencent-connect/openclaw-qqbot), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), and [GNU Gnulib](https://github.com/coreutils/gnulib).
 
 <table>
   <tr>
@@ -19,6 +19,11 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
     <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a></td>
     <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="132" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
     <td align="right"><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="107" height="30" alt="Hermes Agent contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a></td>
+    <td><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="208" height="30" alt="OpenClaw QQBot merged" src="https://img.shields.io/badge/OpenClaw%20QQBot%20merged-555555" /></a></td>
+    <td align="right"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="26" height="30" alt="OpenClaw QQBot merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Atencent-connect%2Fopenclaw-qqbot%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
@@ -44,12 +49,14 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) — enterprise control plane for agent workloads.
 
 - [Merged pull requests](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+- [Preserve queued channel attachments across Gateway pod replacement](https://github.com/openclaw/openclaw-enterprise/pull/8755)
 
 ## OpenClaw
 
 [openclaw/openclaw](https://github.com/openclaw/openclaw) — personal AI assistant you run on your own devices.
 
 - [Merged pull requests](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+- [Keep active agents visible during auxiliary SQLite recovery](https://github.com/openclaw/openclaw/pull/200765)
 
 ## Hermes Agent
 
@@ -57,6 +64,12 @@ Co-authored a fix that lets scheduled jobs use loopback aliases such as `localho
 
 - [Merged fix and contributor credit](https://github.com/NousResearch/hermes-agent/pull/162274)
 - [Co-authored commit on main](https://github.com/NousResearch/hermes-agent/commit/b73180a06d1b1a6b3797a7d44c68229bbd479b6a)
+
+## OpenClaw QQBot
+
+Updated Tencent Connect’s QQ channel plugin so the OpenClaw Gateway can finish shutting down while the plugin saves its message reference indexes.
+
+- [Merged shutdown fix](https://github.com/tencent-connect/openclaw-qqbot/pull/337)
 
 ## DeepSeek Harness
 
