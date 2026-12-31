@@ -6,24 +6,14 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a></td>
-    <td><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="187" height="30" alt="OpenClaw Enterprise" src="https://img.shields.io/badge/OpenClaw%20Enterprise-555555" /></a></td>
-    <td align="right"><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw Enterprise contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
     <td align="center"><a href="https://github.com/openclaw/openclaw"><img width="30" height="30" alt="OpenClaw logo" src="https://avatars.githubusercontent.com/u/252820863?s=60&amp;v=4" /></a></td>
     <td><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="97" height="30" alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-555555" /></a></td>
     <td align="right"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a></td>
-    <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="132" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
-    <td align="right"><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="107" height="30" alt="Hermes Agent contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="138" height="30" alt="OpenClaw QQBot" src="https://img.shields.io/badge/OpenClaw%20QQBot-555555" /></a></td>
-    <td align="right"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw QQBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td align="center"><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a></td>
+    <td><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="187" height="30" alt="OpenClaw Enterprise" src="https://img.shields.io/badge/OpenClaw%20Enterprise-555555" /></a></td>
+    <td align="right"><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw Enterprise contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
@@ -31,14 +21,24 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
     <td align="right"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="107" height="30" alt="DeepSeek Harness contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
-    <td><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="128" height="30" alt="OpenMausBot" src="https://img.shields.io/badge/OpenMausBot-555555" /></a></td>
-    <td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenMausBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a></td>
+    <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="132" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
+    <td align="right"><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="107" height="30" alt="Hermes Agent contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a></td>
     <td><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="68" height="30" alt="Gnulib" src="https://img.shields.io/badge/Gnulib-555555" /></a></td>
     <td align="right"><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="107" height="30" alt="Gnulib contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
+    <td><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="128" height="30" alt="OpenMausBot" src="https://img.shields.io/badge/OpenMausBot-555555" /></a></td>
+    <td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenMausBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a></td>
+    <td><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="138" height="30" alt="OpenClaw QQBot" src="https://img.shields.io/badge/OpenClaw%20QQBot-555555" /></a></td>
+    <td align="right"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw QQBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/zylos-ai/zylos-core"><img width="30" height="30" alt="Zylos Core owner avatar" src="https://avatars.githubusercontent.com/u/254429536?s=60&amp;v=4" /></a></td>
@@ -64,13 +64,6 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 
 ---
 
-## OpenClaw Enterprise
-
-[openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) — enterprise control plane for agent workloads.
-
-- [Merged pull requests](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
-- [Preserve queued channel attachments across Gateway pod replacement](https://github.com/openclaw/openclaw-enterprise/pull/8755)
-
 ## OpenClaw
 
 [openclaw/openclaw](https://github.com/openclaw/openclaw) — personal AI assistant you run on your own devices.
@@ -78,18 +71,12 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 - [Merged pull requests](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
 - [Keep active agents visible during auxiliary SQLite recovery](https://github.com/openclaw/openclaw/pull/200765)
 
-## Hermes Agent
+## OpenClaw Enterprise
 
-Co-authored a fix that lets scheduled jobs use loopback aliases such as `localhost` with a configured local model endpoint.
+[openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) — enterprise control plane for agent workloads.
 
-- [Merged fix and contributor credit](https://github.com/NousResearch/hermes-agent/pull/162274)
-- [Co-authored commit on main](https://github.com/NousResearch/hermes-agent/commit/b73180a06d1b1a6b3797a7d44c68229bbd479b6a)
-
-## OpenClaw QQBot
-
-Updated Tencent Connect’s QQ channel plugin so the OpenClaw Gateway can finish shutting down while the plugin saves its message reference indexes.
-
-- [Merged shutdown fix](https://github.com/tencent-connect/openclaw-qqbot/pull/337)
+- [Merged pull requests](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+- [Preserve queued channel attachments across Gateway pod replacement](https://github.com/openclaw/openclaw-enterprise/pull/8755)
 
 ## DeepSeek Harness
 
@@ -100,11 +87,32 @@ Landed a Win32 directory-picker fix: native UTF-16 path reads were truncating at
 - [Commits](https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star)
 - [The path fix](https://github.com/deepseek-ai/deepseek-harness/commit/51c242749a606c6f001d0eb3894cbc26496e01e5)
 
+## Hermes Agent
+
+Co-authored a fix that lets scheduled jobs use loopback aliases such as `localhost` with a configured local model endpoint.
+
+- [Merged fix and contributor credit](https://github.com/NousResearch/hermes-agent/pull/162274)
+- [Co-authored commit on main](https://github.com/NousResearch/hermes-agent/commit/b73180a06d1b1a6b3797a7d44c68229bbd479b6a)
+
+## Gnulib
+
+[coreutils/gnulib](https://github.com/coreutils/gnulib)
+
+Landed a small ACL-copying correctness fix: `qcopy_acl` now recognizes file descriptor `0` as valid in its XATTR path, avoiding an unnecessary fallback to filename-based copying.
+
+- [The file-descriptor fix](https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c)
+
 ## OpenMausBot
 
 Fixed a sign-in race so an earlier email delivery failure no longer invalidates a newer sign-in code.
 
 - [Merged sign-in fix](https://github.com/milind-soni/OpenMausBot/pull/5448)
+
+## OpenClaw QQBot
+
+Updated Tencent Connect’s QQ channel plugin so the OpenClaw Gateway can finish shutting down while the plugin saves its message reference indexes.
+
+- [Merged shutdown fix](https://github.com/tencent-connect/openclaw-qqbot/pull/337)
 
 ## Zylos Core
 
@@ -125,10 +133,9 @@ Fixed manual iOS sync so it can resume remaining data lanes after a Mailbox ackn
 
 - [Manual sync resume fix](https://github.com/roian6/apple-health-ai-bridge/pull/235)
 
-## Gnulib
+## OpenClaw Weixin
 
-[coreutils/gnulib](https://github.com/coreutils/gnulib)
+Contributed to the community-maintained WeChat channel plugin for OpenClaw.
 
-Landed a small ACL-copying correctness fix: `qcopy_acl` now recognizes file descriptor `0` as valid in its XATTR path, avoiding an unnecessary fallback to filename-based copying.
-
-- [The file-descriptor fix](https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c)
+- [Message replay fix](https://github.com/NewFuture/openclaw-weixin/pull/41)
+- [QR login account alias fix](https://github.com/NewFuture/openclaw-weixin/pull/53)
