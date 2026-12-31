@@ -4,61 +4,32 @@
 
 I run POS terminal products and global sales. Nights, I contribute to open source, with focused fixes for messaging, scheduled jobs, sign-in, and platform compatibility. My contributions include [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise), [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [OpenClaw QQBot](https://github.com/tencent-connect/openclaw-qqbot), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [Zylos Core](https://github.com/zylos-ai/zylos-core), [health-md](https://github.com/isolated-tech/health-md), [Apple Health AI Bridge](https://github.com/roian6/apple-health-ai-bridge), and [GNU Gnulib](https://github.com/coreutils/gnulib).
 
+## Open-source contributions
+
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/openclaw/openclaw"><img width="30" height="30" alt="OpenClaw logo" src="https://avatars.githubusercontent.com/u/252820863?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="97" height="30" alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-555555" /></a></td>
-    <td align="right"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/openclaw/openclaw"><img width="30" height="30" alt="OpenClaw logo" src="https://avatars.githubusercontent.com/u/252820863?s=60&amp;v=4" /></a> <a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw</a></td>
+    <td><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a> <a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw Enterprise</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a></td>
-    <td><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="187" height="30" alt="OpenClaw Enterprise" src="https://img.shields.io/badge/OpenClaw%20Enterprise-555555" /></a></td>
-    <td align="right"><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw Enterprise contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a> <a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star">DeepSeek Harness</a></td>
+    <td><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a> <a href="https://github.com/NousResearch/hermes-agent/pull/162274">Hermes Agent</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="170" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/DeepSeek%20Harness-555555" /></a></td>
-    <td align="right"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="107" height="30" alt="DeepSeek Harness contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a> <a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c">Gnulib</a></td>
+    <td><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a> <a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenMausBot</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a></td>
-    <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="132" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
-    <td align="right"><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="107" height="30" alt="Hermes Agent contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a> <a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw QQBot</a></td>
+    <td><a href="https://github.com/zylos-ai/zylos-core"><img width="30" height="30" alt="Zylos Core owner avatar" src="https://avatars.githubusercontent.com/u/254429536?s=60&amp;v=4" /></a> <a href="https://github.com/zylos-ai/zylos-core/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">Zylos Core</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="68" height="30" alt="Gnulib" src="https://img.shields.io/badge/Gnulib-555555" /></a></td>
-    <td align="right"><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="107" height="30" alt="Gnulib contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/isolated-tech/health-md"><img width="30" height="30" alt="health-md owner avatar" src="https://avatars.githubusercontent.com/u/208181848?s=60&amp;v=4" /></a> <a href="https://github.com/isolated-tech/health-md/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">health-md</a></td>
+    <td><a href="https://github.com/roian6/apple-health-ai-bridge"><img width="30" height="30" alt="Apple Health AI Bridge owner avatar" src="https://avatars.githubusercontent.com/u/23256775?s=60&amp;v=4" /></a> <a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">Apple Health AI Bridge</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
-    <td><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="128" height="30" alt="OpenMausBot" src="https://img.shields.io/badge/OpenMausBot-555555" /></a></td>
-    <td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenMausBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="138" height="30" alt="OpenClaw QQBot" src="https://img.shields.io/badge/OpenClaw%20QQBot-555555" /></a></td>
-    <td align="right"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw QQBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/zylos-ai/zylos-core"><img width="30" height="30" alt="Zylos Core owner avatar" src="https://avatars.githubusercontent.com/u/254429536?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/zylos-ai/zylos-core/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="104" height="30" alt="Zylos Core" src="https://img.shields.io/badge/Zylos%20Core-555555" /></a></td>
-    <td align="right"><a href="https://github.com/zylos-ai/zylos-core/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="Zylos Core contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/isolated-tech/health-md"><img width="30" height="30" alt="health-md owner avatar" src="https://avatars.githubusercontent.com/u/208181848?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/isolated-tech/health-md/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="90" height="30" alt="health-md" src="https://img.shields.io/badge/health-md-555555" /></a></td>
-    <td align="right"><a href="https://github.com/isolated-tech/health-md/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="health-md contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/roian6/apple-health-ai-bridge"><img width="30" height="30" alt="Apple Health AI Bridge owner avatar" src="https://avatars.githubusercontent.com/u/23256775?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="189" height="30" alt="Apple Health AI Bridge" src="https://img.shields.io/badge/Apple%20Health%20AI%20Bridge-555555" /></a></td>
-    <td align="right"><a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="Apple Health AI Bridge contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a></td>
-    <td><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="156" height="30" alt="OpenClaw Weixin" src="https://img.shields.io/badge/OpenClaw%20Weixin-555555" /></a></td>
-    <td align="right"><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw Weixin contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a> <a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw Weixin</a></td>
+    <td></td>
   </tr>
 </table>
 
