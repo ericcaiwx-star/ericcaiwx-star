@@ -13,7 +13,7 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
   </tr>
   <tr>
     <td><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a> <a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star">DeepSeek Harness</a></td>
-    <td><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a> <a href="https://github.com/NousResearch/hermes-agent/pull/162274">Hermes Agent</a></td>
+    <td><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Nous Research avatar" src="https://avatars.githubusercontent.com/u/134168893?s=60&amp;v=4" /></a> <a href="https://github.com/NousResearch/hermes-agent/pull/162274">Hermes Agent</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a> <a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c">Gnulib</a></td>
