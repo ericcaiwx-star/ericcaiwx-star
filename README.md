@@ -8,27 +8,39 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 
 <table>
   <tr>
-    <td><a href="https://github.com/openclaw/openclaw"><img width="30" height="30" alt="OpenClaw logo" src="https://avatars.githubusercontent.com/u/252820863?s=60&amp;v=4" /></a> <a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw</a></td>
-    <td><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a> <a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw Enterprise</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/openclaw/openclaw"><img width="30" height="30" alt="OpenClaw logo" src="https://avatars.githubusercontent.com/u/252820863?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a></td>
+    <td valign="middle"><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw Enterprise</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a> <a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star">DeepSeek Harness</a></td>
-    <td><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Nous Research avatar" src="https://avatars.githubusercontent.com/u/134168893?s=60&amp;v=4" /></a> <a href="https://github.com/NousResearch/hermes-agent/pull/162274">Hermes Agent</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star">DeepSeek Harness</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Nous Research avatar" src="https://avatars.githubusercontent.com/u/134168893?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/NousResearch/hermes-agent/pull/162274">Hermes Agent</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a> <a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c">Gnulib</a></td>
-    <td><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a> <a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenMausBot</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c">Gnulib</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
+    <td valign="middle"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenMausBot</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a> <a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw QQBot</a></td>
-    <td><a href="https://github.com/zylos-ai/zylos-core"><img width="30" height="30" alt="Zylos Core owner avatar" src="https://avatars.githubusercontent.com/u/254429536?s=60&amp;v=4" /></a> <a href="https://github.com/zylos-ai/zylos-core/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">Zylos Core</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw QQBot</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/zylos-ai/zylos-core"><img width="30" height="30" alt="Zylos Core owner avatar" src="https://avatars.githubusercontent.com/u/254429536?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/zylos-ai/zylos-core/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">Zylos Core</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/isolated-tech/health-md"><img width="30" height="30" alt="health-md owner avatar" src="https://avatars.githubusercontent.com/u/208181848?s=60&amp;v=4" /></a> <a href="https://github.com/isolated-tech/health-md/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">health-md</a></td>
-    <td><a href="https://github.com/roian6/apple-health-ai-bridge"><img width="30" height="30" alt="Apple Health AI Bridge owner avatar" src="https://avatars.githubusercontent.com/u/23256775?s=60&amp;v=4" /></a> <a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">Apple Health AI Bridge</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/isolated-tech/health-md"><img width="30" height="30" alt="health-md owner avatar" src="https://avatars.githubusercontent.com/u/208181848?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/isolated-tech/health-md/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">health-md</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/roian6/apple-health-ai-bridge"><img width="30" height="30" alt="Apple Health AI Bridge owner avatar" src="https://avatars.githubusercontent.com/u/23256775?s=60&amp;v=4" /></a></td>
+    <td valign="middle"><a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">Apple Health AI Bridge</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a> <a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw Weixin</a></td>
+    <td align="center" valign="middle"><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a></td>
+    <td valign="middle"><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged">OpenClaw Weixin</a></td>
+    <td></td>
     <td></td>
   </tr>
 </table>
@@ -37,12 +49,16 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 
 ## OpenClaw
 
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Aopenclaw%2Fopenclaw%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+
 [openclaw/openclaw](https://github.com/openclaw/openclaw) — personal AI assistant you run on your own devices.
 
 - [Merged pull requests](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
 - [Keep active agents visible during auxiliary SQLite recovery](https://github.com/openclaw/openclaw/pull/200765)
 
 ## OpenClaw Enterprise
+
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Aopenclaw%2Fopenclaw-enterprise%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
 
 [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) — enterprise control plane for agent workloads.
 
@@ -75,17 +91,23 @@ Landed a small ACL-copying correctness fix: `qcopy_acl` now recognizes file desc
 
 ## OpenMausBot
 
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Amilind-soni%2FOpenMausBot%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+
 Fixed a sign-in race so an earlier email delivery failure no longer invalidates a newer sign-in code.
 
 - [Merged sign-in fix](https://github.com/milind-soni/OpenMausBot/pull/5448)
 
 ## OpenClaw QQBot
 
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Atencent-connect%2Fopenclaw-qqbot%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+
 Updated Tencent Connect’s QQ channel plugin so the OpenClaw Gateway can finish shutting down while the plugin saves its message reference indexes.
 
 - [Merged shutdown fix](https://github.com/tencent-connect/openclaw-qqbot/pull/337)
 
 ## Zylos Core
+
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Azylos-ai%2Fzylos-core%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/zylos-ai/zylos-core/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
 
 Improved Codex session configuration, including explicit Apps opt-in and honoring the operator's permission setting.
 
@@ -94,17 +116,23 @@ Improved Codex session configuration, including explicit Apps opt-in and honorin
 
 ## health-md
 
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Aisolated-tech%2Fhealth-md%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/isolated-tech/health-md/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+
 Fixed iOS scheduling so an earlier completed daily export does not mask a later Today Refresh.
 
 - [iOS refresh scheduling fix](https://github.com/isolated-tech/health-md/pull/760)
 
 ## Apple Health AI Bridge
 
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3Aroian6%2Fapple-health-ai-bridge%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
+
 Fixed manual iOS sync so it can resume remaining data lanes after a Mailbox acknowledgment.
 
 - [Manual sync resume fix](https://github.com/roian6/apple-health-ai-bridge/pull/235)
 
 ## OpenClaw Weixin
+
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=repo%3ANewFuture%2Fopenclaw-weixin%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged)
 
 Contributed to the community-maintained WeChat channel plugin for OpenClaw.
 
