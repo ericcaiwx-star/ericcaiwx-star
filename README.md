@@ -7,37 +7,37 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
 <table>
   <tr>
     <td align="center"><a href="https://github.com/openclaw/openclaw-enterprise"><img width="30" height="30" alt="OpenClaw Enterprise mascot" src="https://raw.githubusercontent.com/openclaw/openclaw-enterprise/main/docs/assets/oce-mascot.png" /></a></td>
-    <td><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="257" height="30" alt="OpenClaw Enterprise merged" src="https://img.shields.io/badge/OpenClaw%20Enterprise%20merged-555555" /></a></td>
-    <td align="right"><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="47" height="30" alt="OpenClaw Enterprise merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Aopenclaw%2Fopenclaw-enterprise%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
+    <td><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="188" height="30" alt="OpenClaw Enterprise" src="https://img.shields.io/badge/OpenClaw%20Enterprise-555555" /></a></td>
+    <td align="right"><a href="https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw Enterprise contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/openclaw/openclaw"><img width="30" height="30" alt="OpenClaw logo" src="https://avatars.githubusercontent.com/u/252820863?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="167" height="30" alt="OpenClaw merged" src="https://img.shields.io/badge/OpenClaw%20merged-555555" /></a></td>
-    <td align="right"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="35" height="30" alt="OpenClaw merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Aopenclaw%2Fopenclaw%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
+    <td><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="89" height="30" alt="OpenClaw" src="https://img.shields.io/badge/OpenClaw-555555" /></a></td>
+    <td align="right"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img width="30" height="30" alt="Hermes Agent logo" src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/logo.png" /></a></td>
-    <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="132" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
+    <td><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="83" height="30" alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-555555" /></a></td>
     <td align="right"><a href="https://github.com/NousResearch/hermes-agent/pull/162274"><img width="107" height="30" alt="Hermes Agent contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/tencent-connect/openclaw-qqbot"><img width="30" height="30" alt="Tencent Connect avatar" src="https://avatars.githubusercontent.com/u/89066837?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="208" height="30" alt="OpenClaw QQBot merged" src="https://img.shields.io/badge/OpenClaw%20QQBot%20merged-555555" /></a></td>
-    <td align="right"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="26" height="30" alt="OpenClaw QQBot merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Atencent-connect%2Fopenclaw-qqbot%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
+    <td><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="139" height="30" alt="OpenClaw QQBot" src="https://img.shields.io/badge/OpenClaw%20QQBot-555555" /></a></td>
+    <td align="right"><a href="https://github.com/tencent-connect/openclaw-qqbot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw QQBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/deepseek-ai/deepseek-harness"><img width="30" height="30" alt="DeepSeek AI logo" src="https://avatars.githubusercontent.com/u/148330874?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="170" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/DeepSeek%20Harness-555555" /></a></td>
-    <td align="right"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="107" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+    <td><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="118" height="30" alt="DeepSeek Harness" src="https://img.shields.io/badge/DeepSeek%20Harness-555555" /></a></td>
+    <td align="right"><a href="https://github.com/deepseek-ai/deepseek-harness/commits?author=ericcaiwx-star"><img width="107" height="30" alt="DeepSeek Harness contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/milind-soni/OpenMausBot"><img width="30" height="30" alt="OpenMausBot logo" src="https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/public/app-icon-192.png" /></a></td>
-    <td><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="198" height="30" alt="OpenMausBot merged" src="https://img.shields.io/badge/OpenMausBot%20merged-555555" /></a></td>
-    <td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="26" height="30" alt="OpenMausBot merged PRs" src="https://img.shields.io/github/issues-search?query=repo%3Amilind-soni%2FOpenMausBot%20is%3Apr%20author%3Aericcaiwx-star%20is%3Amerged&amp;label=&amp;color=2ea44f" /></a></td>
+    <td><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="121" height="30" alt="OpenMausBot" src="https://img.shields.io/badge/OpenMausBot-555555" /></a></td>
+    <td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenMausBot contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/coreutils/gnulib"><img width="30" height="30" alt="Gnulib organization logo" src="https://avatars.githubusercontent.com/u/4958508?s=60&amp;v=4" /></a></td>
-    <td><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="68" height="30" alt="Gnulib" src="https://img.shields.io/badge/Gnulib-555555" /></a></td>
+    <td><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="31" height="30" alt="Gnulib" src="https://img.shields.io/badge/Gnulib-555555" /></a></td>
     <td align="right"><a href="https://github.com/coreutils/gnulib/commit/a466eb2fd4ceebfebafe752696d912b6c7b9127c"><img width="107" height="30" alt="Gnulib contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
 </table>
