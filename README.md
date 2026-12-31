@@ -55,6 +55,11 @@ I run POS terminal products and global sales. Nights, I contribute to open sourc
     <td><a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="189" height="30" alt="Apple Health AI Bridge" src="https://img.shields.io/badge/Apple%20Health%20AI%20Bridge-555555" /></a></td>
     <td align="right"><a href="https://github.com/roian6/apple-health-ai-bridge/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="Apple Health AI Bridge contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
   </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/NewFuture/openclaw-weixin"><img width="30" height="30" alt="OpenClaw Weixin logo" src="https://raw.githubusercontent.com/NewFuture/openclaw-weixin/main/assets/icon.png" /></a></td>
+    <td><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="156" height="30" alt="OpenClaw Weixin" src="https://img.shields.io/badge/OpenClaw%20Weixin-555555" /></a></td>
+    <td align="right"><a href="https://github.com/NewFuture/openclaw-weixin/pulls?q=is%3Apr+author%3Aericcaiwx-star+is%3Amerged"><img width="107" height="30" alt="OpenClaw Weixin contributor" src="https://img.shields.io/badge/contributor-6f42c1" /></a></td>
+  </tr>
 </table>
 
 ---
